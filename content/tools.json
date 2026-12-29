@@ -51,8 +51,7 @@
     "name": "git-planner-go",
     "desc": "Arbeitsansicht für Issues, Changes, PRs, CI und Belege.",
     "cat": "Web-App",
-    "since": "2026",
-    "repo": "https://github.com/niclasedge/git-planner-go"
+    "since": "2026"
   },
   {
     "id": "iac-stack-template",
@@ -83,8 +82,7 @@
     "name": "Process Atlas",
     "desc": "BPMN-Diagramme im Browser mit Drill-down in Teilprozesse.",
     "cat": "Web-App",
-    "since": "2026",
-    "repo": "https://github.com/niclasedge/process-atlas"
+    "since": "2026"
   },
   {
     "id": "archgraph",
@@ -149,8 +147,7 @@
     "name": "live-plan",
     "desc": "Lebendes Sitzungsdokument mit Fragen, Schritten, Belegen.",
     "cat": "Skill",
-    "since": "2026",
-    "repo": "https://github.com/niclasedge/live-plan"
+    "since": "2026"
   },
   {
     "id": "llm-evals",
